@@ -1,3 +1,4 @@
+git status
 git init // Initialize git repositery
 git add filename  (git add .) // Add all Files or single file to the phase of Staged
 git rm --cached filename (File back to untracked Zone)
