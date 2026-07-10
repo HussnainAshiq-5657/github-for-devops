@@ -1,0 +1,1 @@
+print("Hello Friends, Kia haal chal sab theak ha?");
