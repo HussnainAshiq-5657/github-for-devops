@@ -18,4 +18,4 @@ git checkout -B developer
 git switch developer
 git log (git log --oneline)
 
-// This file written by Muhammad Hussnain Ashiq (Devops Engineer)
+This file written by Muhammad Hussnain Ashiq (Devops Engineer)
