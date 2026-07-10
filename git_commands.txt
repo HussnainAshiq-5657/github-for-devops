@@ -1,0 +1,19 @@
+git init // Initialize git repositery
+git add filename  (git add .) // Add all Files or single file to the phase of Staged
+git rm --cached filename (File back to untracked Zone)
+git commit -m "Hello Developers" (All Files Goes from File System to git)
+
+// Now if you delete a file (rm filename) then you can restore it because it is in version control system git by (git restore filename).
+
+git remote add origin https://(Git repositery link)
+git push origin master
+
+// if you push from local then it ask for authentication then goes to profile setting click on developer setting and then goes to the personal access token then create token classic after making it then goes to the terminal 
+ 
+git remote set-url origin https://(Token)@github.com/repolink
+
+git branch 
+git branch developer
+git checkout -B developer 
+git switch developer
+git log (git log --oneline)
