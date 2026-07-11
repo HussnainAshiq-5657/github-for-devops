@@ -3,4 +3,4 @@ def my_function():
     return a
 
 
-hello()
+my_function()

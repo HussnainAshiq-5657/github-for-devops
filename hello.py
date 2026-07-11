@@ -1,5 +1,6 @@
 def hello():
     """ this is demo """
-    return "Hello, World!"
+    return "Hello World!"
 
-print(hello())
+
+hello()
