@@ -1,1 +1,6 @@
-print("Hello Friends, Kia haal chal sab theak ha?");
+def hello():
+    """ this is demo """
+    return "Hello, World!"
+
+
+hello()

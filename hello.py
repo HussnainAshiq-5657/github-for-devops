@@ -1,1 +1,5 @@
-print("Hello, World!")Hello Yar
+def hello():
+    """ this is demo """
+    return "Hello, World!"
+
+print(hello())
